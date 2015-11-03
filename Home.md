@@ -4,7 +4,7 @@ We will add resources for programming to this wiki as the season progresses.
 
 ## Git 
 
-* [Setting up a project in git in Eclipse]
+* [[Setting up a project in git in Eclipse]]
 
    How to get things started.
 
