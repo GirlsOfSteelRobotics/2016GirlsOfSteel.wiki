@@ -2,6 +2,10 @@ _This Wiki contains procedural documentation for the Girls of Steel programmers 
 
 We will add resources for programming to this wiki as the season progresses. 
 
+## Resources about Subsystems
+
+[[Camera and Vision Processing]]
+
 ## Git 
 
 * [[Setting up a project in git in Eclipse]]
