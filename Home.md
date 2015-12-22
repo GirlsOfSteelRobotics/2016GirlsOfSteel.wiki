@@ -1,21 +1,3 @@
-_This Wiki contains procedural documentation for the Girls of Steel programmers for the 2016 FRC season._
+The contents of this wiki have been moved to a new repository: [Docs](https://github.com/GirlsOfSteelRobotics/Docs/wiki/)
 
-We will add resources for programming to this wiki as the season progresses. 
-
-## Resources about Subsystems
-
-[[Camera and Vision Processing]]
-
-## Git 
-
-* [[Setting up a project in git in Eclipse]]
-
-   How to get things started.
-
-* [Handy git flow chart](https://github.com/GirlsOfSteelRobotics/GitPlaytime/blob/master/LearningGit/git-flowchart.png)
-
-    How to use git from Eclipse.
-
-* [[What's going on with git?]]
-
-    What's the story with all those magic keywords?
+_Since the instructions aren't particularly tied to any one season, it will be easier to maintain the pages in a location that doesn't change every year. Note that the old pages that were started in the 2016 repo are still available from the menu on the right._
